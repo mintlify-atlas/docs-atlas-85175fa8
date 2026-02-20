@@ -1,0 +1,118 @@
+{
+  "projectType": "general",
+  "projectName": "nvim-luffy",
+  "projectDescription": "A modern, feature-rich Neovim configuration with LSP support, fuzzy finding, and Git integration",
+  "theme": "palm",
+  "primaryColor": "#1e90ff",
+  "lightColor": "#4da6ff",
+  "darkColor": "#0066cc",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Core Configuration",
+        "pages": [
+          "core/options",
+          "core/keymaps",
+          "core/autocommands"
+        ]
+      },
+      {
+        "group": "Plugin System",
+        "pages": [
+          "plugins/overview",
+          "plugins/lazy-nvim"
+        ]
+      },
+      {
+        "group": "LSP & Development",
+        "pages": [
+          "lsp/setup",
+          "lsp/mason",
+          "lsp/completion",
+          "lsp/formatting"
+        ]
+      },
+      {
+        "group": "UI & Navigation",
+        "pages": [
+          "plugins/telescope",
+          "plugins/nvim-tree",
+          "plugins/harpoon",
+          "plugins/flash",
+          "plugins/alpha"
+        ]
+      },
+      {
+        "group": "Git Integration",
+        "pages": [
+          "plugins/neogit",
+          "plugins/diffview"
+        ]
+      },
+      {
+        "group": "Editing & Utilities",
+        "pages": [
+          "plugins/treesitter",
+          "plugins/autopairs",
+          "plugins/snacks",
+          "plugins/trouble"
+        ]
+      },
+      {
+        "group": "Theming",
+        "pages": [
+          "themes/colorschemes",
+          "themes/customization"
+        ]
+      },
+      {
+        "group": "Customization",
+        "pages": [
+          "customization/extending",
+          "customization/adding-plugins",
+          "customization/tips"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Modern plugin management with lazy.nvim",
+    "Full LSP support with Mason",
+    "Fuzzy finding with Telescope",
+    "Git integration with Neogit and Diffview",
+    "Advanced navigation with Harpoon and Flash",
+    "Syntax highlighting with Treesitter",
+    "Auto-completion with nvim-cmp",
+    "Multiple colorscheme options",
+    "Custom One Piece themed dashboard"
+  ],
+  "publicApiSurface": [
+    "Core Options (lua/leyland/core/options.lua)",
+    "Core Keymaps (lua/leyland/core/keymaps.lua)",
+    "Core Autocommands (lua/leyland/core/autocommands.lua)",
+    "Plugin: Alpha Dashboard (lua/leyland/plugins/alpha.lua)",
+    "Plugin: Autopairs (lua/leyland/plugins/autopairs.lua)",
+    "Plugin: Colorschemes (lua/leyland/plugins/colorscheme.lua)",
+    "Plugin: Diffview (lua/leyland/plugins/diffview.lua)",
+    "Plugin: Flash (lua/leyland/plugins/flash.lua)",
+    "Plugin: Formatting (lua/leyland/plugins/formatting.lua)",
+    "Plugin: Harpoon (lua/leyland/plugins/harpoon.lua)",
+    "Plugin: Neogit (lua/leyland/plugins/neogit.lua)",
+    "Plugin: nvim-cmp (lua/leyland/plugins/nvim-cmp.lua)",
+    "Plugin: nvim-tree (lua/leyland/plugins/nvim-tree.lua)",
+    "Plugin: Snacks (lua/leyland/plugins/snacks.lua)",
+    "Plugin: Telescope (lua/leyland/plugins/telescope.lua)",
+    "Plugin: Treesitter (lua/leyland/plugins/treesitter.lua)",
+    "Plugin: Trouble (lua/leyland/plugins/trouble.lua)",
+    "LSP: Configuration (lua/leyland/plugins/lsp/lsp.lua)",
+    "LSP: Mason (lua/leyland/plugins/lsp/mason.lua)"
+  ]
+}
